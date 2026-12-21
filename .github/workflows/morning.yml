@@ -1,0 +1,15 @@
+name: morning-digest
+
+on:
+  schedule:
+    - cron: "0 22 * * *" # 毎朝7:00(日本時間)。cronはUTCで書く
+  workflow_dispatch: # 手動実行ボタン
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 notify.py
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}

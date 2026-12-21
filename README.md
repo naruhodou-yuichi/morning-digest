@@ -12,6 +12,6 @@ python3 notify.py
 
 ## 今後やること
 
-- [ ] GitHub Actionsで毎朝自動実行
+- [x] GitHub Actionsで毎朝自動実行
 - [ ] 天気を追加
 - [ ] ゴミの日を追加
